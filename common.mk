@@ -78,7 +78,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@5.0-impl:32 \
     android.hardware.audio.service \
     android.hardware.audio.effect@5.0-impl:32 \
-    android.hardware.soundtrigger@2.2-impl \
     audio.a2dp.default \
     audio.primary.msm8953 \
     audio.r_submix.default \
@@ -88,6 +87,11 @@ PRODUCT_PACKAGES += \
     libqcomvisualizer \
     libqcomvoiceprocessing \
     libvolumelistener
+
+# Ocean has no sound_trigger.primary backend. Match its VINTF override.
+ifneq ($(TARGET_PRODUCT),izumi_ocean)
+PRODUCT_PACKAGES += android.hardware.soundtrigger@2.2-impl
+endif
 
 PRODUCT_COPY_FILES += \
     frameworks/av/services/audiopolicy/config/a2dp_in_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_in_audio_policy_configuration.xml \
