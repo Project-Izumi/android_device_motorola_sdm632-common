@@ -74,7 +74,7 @@ product/lib64/vendor.qti.data.factory@2.1.so
 product/lib64/vendor.qti.data.slm@1.0.so
 product/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so
 product/lib64/vendor.qti.hardware.slmadapter@1.0.so
--vendor/app/CneApp/CneApp.apk
+-vendor/app/CneApp/CneApp.apk|239c2ff019f1dd46af5f1b37c3f1d421a5a5fdc7
 vendor/etc/cne/profileSlm.xml
 vendor/etc/cne/slm.conf
 vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml
@@ -106,12 +106,12 @@ vendor/etc/cne/wqeclient/VZW/VZW_profile5.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile6.xml
 vendor/etc/init/cnd.rc
 vendor/lib64/libcacertclient.so
-vendor/lib64/libcneapiclient.so
+vendor/lib64/libcneapiclient.so|00465d29c6e4ea19fc3f3787f9869b2c830a4eea
 vendor/lib64/libcneoplookup.so
 vendor/lib64/libcneqmiutils.so
-vendor/lib64/libwms.so
-vendor/lib64/libwqe.so
-vendor/lib64/libxml.so
+vendor/lib64/libwms.so|9d4e07c9fa9c2170451a030a8645662269a827bb
+vendor/lib64/libwqe.so|24cc68c56545f8a2c1419099f71986cc411ab6c9
+vendor/lib64/libxml.so|3d6ddc759b5804b2279f66471c9879636a70d801
 vendor/lib64/vendor.qti.data.factory@2.0.so
 vendor/lib64/vendor.qti.data.factory@2.1.so
 vendor/lib64/vendor.qti.data.slm@1.0.so
@@ -130,9 +130,9 @@ vendor/lib64/vendor.qti.hardware.factory@1.1.so
 vendor/lib64/vendor.qti.hardware.slmadapter@1.0.so
 vendor/lib64/vendor.qti.latency@2.0.so
 
-# CNE - from lake QPW30.61-18
-vendor/bin/cnd|ca653a8064fe83a12a12798a73c9cc8c1fecf758
-vendor/lib64/libcne.so|1344c4749026a55eee9e3a814c7a71b6733e08fb
+# CNE - from lake QPWS30.142-Q3-28-25-9 (LineageOS 30891ed)
+vendor/bin/cnd|3b4bd3a67c3e13042dd81b48f7242dad84c67a10
+vendor/lib64/libcne.so|d17ca29b9fa1e1fc491921fe27aa0c85d28d3b8e
 
 # DRM - HDCP
 vendor/lib/libmm-hdcpmgr.so
