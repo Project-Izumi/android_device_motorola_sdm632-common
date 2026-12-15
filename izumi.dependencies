@@ -1,0 +1,22 @@
+[
+  {
+    "repository": "Project-Izumi/android_kernel_motorola_sdm632",
+    "target_path": "kernel/motorola/sdm632",
+    "branch": "izumi-11"
+  },
+  {
+    "repository": "Project-Izumi/android_hardware_motorola",
+    "target_path": "hardware/motorola",
+    "branch": "izumi-11"
+  },
+  {
+    "repository": "Project-Izumi/android_external_bson",
+    "target_path": "external/bson",
+    "branch": "izumi-11"
+  },
+  {
+    "repository": "Project-Izumi/android_vendor_motorola_sdm632",
+    "target_path": "vendor/motorola",
+    "branch": "izumi-11"
+  }
+]
