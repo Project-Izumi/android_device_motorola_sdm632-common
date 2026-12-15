@@ -1113,6 +1113,8 @@
     <!-- ID 2433 has its own asset, so the T-Mobile fallback no longer loads.
          Retain the working IMS and messaging settings for Assurance on 310240. -->
     <carrier_config mcc="310" mnc="240" gid1="1A53">
+        <boolean name="carrier_name_override_bool" value="true"/>
+        <string name="carrier_name_string">Assurance Wireless</string>
         <boolean name="carrier_ims_gba_required_bool" value="true"/>
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true"/>
         <boolean name="mmsCloseConnection" value="true"/>
